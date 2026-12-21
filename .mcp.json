@@ -1,0 +1,8 @@
+{
+	"mcpServers": {
+		"Mon site WordPress": {
+			"type": "http",
+			"url": "https://essai.zbrander.com/index.php/wp-json/easy-mcp-ai/v1/mcp"
+		}
+	}
+}
