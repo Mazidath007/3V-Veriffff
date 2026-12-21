@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Demander un devis VGP, VMS ou VRS | 3V Vérif</title>
+  <meta name="description" content="Décrivez votre équipement et demandez un devis à 3V Vérif pour une VGP, VMS ou VRS en Auvergne-Rhône-Alpes. Contact direct par téléphone ou e-mail.">
+  <meta name="theme-color" content="#111214">
+  <link rel="stylesheet" href="./assets/css/site.css">
+  <script src="./assets/js/layout.js" defer></script>
+  <script src="./assets/js/main.js" defer></script>
+</head>
+<body>
+  <div id="site-header"></div>
+  <main id="main">
+    <section class="page-hero">
+      <div class="wrap page-hero-grid">
+        <div><p class="eyebrow">Demande de devis</p><h1>Parlons de votre équipement</h1><p class="lead">Renseignez les informations utiles. Le formulaire prépare un e-mail sur votre appareil ; il ne transmet pas automatiquement vos données à un serveur.</p></div>
+        <img class="page-image" src="./assets/img/engin-chantier.jpg" width="960" height="640" alt="Pelle mécanique et bulldozer sur un chantier de terrassement" loading="eager" decoding="async">
+      </div>
+    </section>
+    <section class="section" id="formulaire">
+      <div class="wrap quote-layout">
+        <form id="quote-form" class="card form-card">
+          <h2>Votre demande</h2>
+          <p class="muted">Les champs marqués d’un astérisque sont requis.</p>
+          <div class="form-grid">
+            <label>Nom complet *<input name="nom" autocomplete="name" required></label>
+            <label>Entreprise<input name="entreprise" autocomplete="organization"></label>
+            <label>Téléphone *<input name="telephone" type="tel" autocomplete="tel" required></label>
+            <label>E-mail<input name="email" type="email" autocomplete="email"></label>
+            <label>Vérification envisagée
+              <select id="verification" name="verification">
+                <option value="">Je ne sais pas</option><option value="VGP">VGP</option><option value="VMS">VMS</option><option value="VRS">VRS</option>
+              </select>
+            </label>
+            <label>Type d’équipement *<input name="equipement" placeholder="Chariot, nacelle…" required></label>
+            <label class="full-width">Lieu d’intervention *<input name="lieu" autocomplete="address-level2" placeholder="Commune ou département" required></label>
+            <label class="full-width">Votre demande *<textarea name="message" rows="5" required></textarea></label>
+          </div>
+          <button class="button" type="submit">Préparer ma demande</button>
+          <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+          <div id="prepared-request" class="prepared-request" hidden>
+            <label for="request-preview">Copiez ce texte si votre messagerie ne s’ouvre pas</label>
+            <textarea id="request-preview" rows="10" readonly></textarea>
+            <div class="hero-actions">
+              <a id="open-email" class="button" href="mailto:contact@3vverif.fr">Ouvrir mon application e-mail</a>
+              <button id="copy-request" class="button button-outline" type="button">Copier le texte</button>
+            </div>
+          </div>
+          <noscript><p class="notice">JavaScript est désactivé. Contactez-nous directement par téléphone ou e-mail pour transmettre votre demande.</p></noscript>
+        </form>
+        <aside class="card contact-card">
+          <p class="eyebrow">Autres moyens de contact</p>
+          <h2>Nous joindre directement</h2>
+          <p>Téléphone<br><a class="contact-value" href="tel:+33665332989">06 65 33 29 89</a></p>
+          <p>E-mail<br><a id="contact-email" class="contact-value" href="mailto:contact@3vverif.fr">contact@3vverif.fr</a></p>
+          <button id="copy-email" class="button button-outline" type="button">Copier l’adresse e-mail</button>
+          <p id="copy-status" class="form-status" role="status" aria-live="polite"></p>
+          <p class="muted">Zone d’intervention : Auvergne-Rhône-Alpes.</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+</body>
+</html>
